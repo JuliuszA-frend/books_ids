@@ -1341,11 +1341,11 @@ window.onload = function () {
 
   transformElement(149, "https://takczytam.com/c/52/nowosci.html");
   transformElement(117, "https://takczytam.com/c/491/dla-dzieci-i-mlodziezy.html");
-  transformElement(191, "https://takczytam.com/c/269/obyczajowa.html");
-  transformElement(192, "https://takczytam.com/c/338/kolorowanki-i-wycinanki-dla-dzieci-dziecieca-i-mlodziezowa.html");
+  transformElement(191, "https://takczytam.com/401-dorosli");
+  transformElement(192, "https://takczytam.com/402-dzieci-i-mlodziez");
+  transformElement(142, "https://takczytam.com/prezent-dla");
   transformElement(193, "https://takczytam.com/c/278/historyczna-i-przygodowa.html");
   transformElement(126, "https://takczytam.com/seria-psi-patrol");
-  transformElement(142, "https://takczytam.com/c/295/historia.html");
   transformElement(194, "https://takczytam.com/c/450/rebusy-labirynty-lamiglowki-dla-dzieci-dziecieca-i-mlodziezowa.html");
   transformElement(143, "https://takczytam.com/c/273/kryminal.html");
 
